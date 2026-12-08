@@ -1,0 +1,13 @@
+{
+    "name": "recipe-agent",
+    "version": "2.0.0",
+    "private": true,
+    "type": "module",
+    "engines": {
+        "node": "22.x"
+    },
+    "dependencies": {
+        "ai": "latest",
+        "@upstash/redis": "latest"
+    }
+}
