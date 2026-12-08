@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Admin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Admin</h1>
+    <p class="subtitle">Create and manage invite codes.</p>
+
+    <section id="login-screen">
+      <form id="login-form">
+        <label for="password-input">Admin password</label>
+        <input id="password-input" type="password" autocomplete="current-password" autocapitalize="off" autocorrect="off" spellcheck="false" required>
+        <button type="submit" id="login-button">Sign in</button>
+      </form>
+    </section>
+
+    <section id="admin-screen" hidden>
+      <form id="create-form">
+        <label for="name-input">Name (optional, e.g. ANA)</label>
+        <input id="name-input" type="text" autocomplete="off" autocapitalize="characters" maxlength="12">
+
+        <label for="uses-input">Uses</label>
+        <input id="uses-input" type="number" inputmode="numeric" min="1" max="100" value="3" required>
+
+        <button type="submit" id="create-button">Create code</button>
+      </form>
+
+      <div id="created" hidden>
+        <p class="subtitle">New code:</p>
+        <pre id="created-code"></pre>
+        <div class="result-bar">
+          <button type="button" id="share-button">Share</button>
+          <button type="button" id="copy-code-button">Copy</button>
+        </div>
+      </div>
+
+      <div class="result-bar" style="margin-top: 24px;">
+        <h2>All codes</h2>
+        <div>
+          <button type="button" id="refresh-button">Refresh</button>
+          <button type="button" id="logout-button">Sign out</button>
+        </div>
+      </div>
+      <div id="codes"></div>
+    </section>
+
+    <p id="message" class="message" role="status" hidden></p>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>
